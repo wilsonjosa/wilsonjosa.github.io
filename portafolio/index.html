@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilson Josa | Desarrollador Python Junior</title>
+  <meta name="description" content="Portafolio de Wilson Josa, desarrollador Python junior: backend, bases de datos y manejo de datos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Aplica el tema guardado antes de pintar la página (evita parpadeo)
+    (function () {
+      var t = localStorage.getItem('tema');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo">&lt;wilson/&gt;</a>
+      <nav class="nav__links" id="menu" aria-label="Principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="btn-tema" aria-label="Cambiar tema claro u oscuro">◐</button>
+        <button class="icon-btn nav__toggle" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__hello">Hola, soy</p>
+          <h1>Wilson Josa</h1>
+          <h2 class="hero__role">Desarrollador <span class="accent">Python</span> Junior</h2>
+          <p class="hero__desc">
+            Construyo aplicaciones web y herramientas para manejar datos con Python y bases de datos.
+            Tengo experiencia depurando, consolidando y validando datos reales en el sector salud, y ahora lo hago con código.
+          </p>
+          <div class="hero__cta">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="#contacto" class="btn btn--ghost">Contactarme</a>
+          </div>
+          <p class="hero__status"><span class="dot"></span> Disponible para prácticas o trabajo junior · Pasto, Colombia · Remoto</p>
+        </div>
+        <div class="hero__photo">
+          <img src="assets/foto.jpg" alt="Foto de Wilson Josa" width="300" height="300">
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <h2 class="section__title"><span>01.</span> Sobre mí</h2>
+        <div class="about">
+          <div class="about__text">
+            <p>
+              Soy tecnólogo en Gestión de Redes de Datos (SENA) y estudio Ingeniería Electrónica (7.º semestre) en la Universidad de Nariño.
+              Mientras termino la carrera, me estoy enfocando en el desarrollo de software con <strong>Python</strong>,
+              <strong>bases de datos relacionales</strong> y <strong>desarrollo web</strong>.
+            </p>
+            <p>
+              En Asmet Salud EPS trabajé recolectando, depurando y consolidando datos para reportes departamentales
+              y nacionales, cuidando su calidad. En la Universidad apoyo la sistematización de la base de datos de la
+              Biblioteca de Sonidos de Nariño (SONAR). Esa experiencia me enseñó lo que más valoro de programar:
+              convertir datos desordenados en información útil.
+            </p>
+            <p>
+              Soy responsable, organizado y aprendo rápido. Busco mi primer rol como desarrollador junior
+              donde pueda aportar y seguir creciendo.
+            </p>
+          </div>
+          <ul class="about__facts">
+            <li><strong>+3 años</strong><span>de experiencia laboral</span></li>
+            <li><strong>Datos</strong><span>depuración y reportes en el sector salud</span></li>
+            <li><strong>Inglés</strong><span>nivel intermedio</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section section--alt" id="habilidades">
+      <div class="container">
+        <h2 class="section__title"><span>02.</span> Habilidades</h2>
+        <div class="skills">
+          <div class="skill-card">
+            <h3>Lenguajes</h3>
+            <ul class="tags">
+              <li>Python</li><li>POO</li><li>SQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Backend y bases de datos</h3>
+            <ul class="tags">
+              <li>Bases de datos relacionales</li><li>PostgreSQL</li><li>Django</li><li>FastAPI</li><li>APIs REST</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Datos</h3>
+            <ul class="tags">
+              <li>Depuración de datos</li><li>Consolidación y reportes</li><li>Calidad de datos</li><li>Excel</li><li>Pandas</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Herramientas</h3>
+            <ul class="tags">
+              <li>Git</li><li>GitHub</li><li>Linux</li><li>Redes TCP/IP</li><li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">Aprendiendo ahora: Django, FastAPI, PostgreSQL y React, construyendo los proyectos de abajo.</p>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <h2 class="section__title"><span>03.</span> Proyectos</h2>
+        <div class="filters" id="filtros" role="tablist" aria-label="Filtrar proyectos"></div>
+        <div class="projects" id="lista-proyectos"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section section--alt" id="experiencia">
+      <div class="container">
+        <h2 class="section__title"><span>04.</span> Experiencia</h2>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__date">oct. 2026 – nov. 2026</span>
+            <h3>Monitor de sistematización de datos</h3>
+            <p class="timeline__org">Departamento de Biología · Universidad de Nariño</p>
+            <p>Apoyo en la sistematización de la base de datos de sonidos ambientales de la Biblioteca de Sonidos de Nariño (SONAR).</p>
+          </li>
+          <li>
+            <span class="timeline__date">feb. 2026 – ago. 2026</span>
+            <h3>Monitor de administración de red de datos</h3>
+            <p class="timeline__org">Infraestructura de Informática y Telecomunicaciones · Universidad de Nariño</p>
+            <p>Apoyo en la administración de la red institucional. Seleccionado en tres periodos consecutivos.</p>
+          </li>
+          <li>
+            <span class="timeline__date">2023</span>
+            <h3>Analista de información departamental</h3>
+            <p class="timeline__org">Asmet Salud EPS · Nariño</p>
+            <p>Recolección, consolidación y depuración de datos de prestación de servicios de salud. Reportes departamentales y nacionales, seguimiento a la calidad de la información y apoyo a las IPS en el cargue de RIPS.</p>
+          </li>
+          <li>
+            <span class="timeline__date">2020 – 2023</span>
+            <h3>Técnico de fibra óptica corporativa</h3>
+            <p class="timeline__org">Dico S.A. (aliado de Claro) · Pasto</p>
+            <p>Coordinación con equipos técnicos, informes de avance, control de inventario de materiales y registro de horas del equipo en el sistema interno.</p>
+          </li>
+        </ol>
+
+        <h3 class="subhead">Formación</h3>
+        <div class="edu">
+          <div class="edu__item">
+            <h4>Ingeniería Electrónica · Universidad de Nariño</h4>
+            <p>7.º semestre · 2023 – actualidad</p>
+          </div>
+          <div class="edu__item">
+            <h4>Tecnólogo en Gestión de Redes de Datos · SENA</h4>
+            <p>2020</p>
+          </div>
+          <div class="edu__item">
+            <h4>Python Essentials 1</h4>
+            <p>Funciones y programación orientada a objetos · 2024</p>
+          </div>
+          <div class="edu__item">
+            <h4>Fundamentos de Bases de Datos · Platzi</h4>
+            <p>Diseño de bases de datos relacionales y SGBD · 2023</p>
+          </div>
+          <div class="edu__item">
+            <h4>Pensamiento Lógico · Platzi</h4>
+            <p>Estructuras lógicas y razonamiento secuencial</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+      <div class="container contact">
+        <h2 class="section__title section__title--center"><span>05.</span> Contacto</h2>
+        <p>¿Tienes una vacante junior, una práctica o un proyecto? Escríbeme y te respondo pronto.</p>
+        <div class="contact__links">
+          <a class="btn btn--primary" href="mailto:willex2399@gmail.com">willex2399@gmail.com</a>
+          <a class="btn btn--ghost" href="https://github.com/wilsonjosa" target="_blank" rel="noopener">GitHub</a>
+          <!-- Cuando tengas LinkedIn, quita el comentario y pon tu enlace:
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener">LinkedIn</a>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="anio"></span> Wilson Josa · Hecho con HTML, CSS y JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="js/proyectos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
